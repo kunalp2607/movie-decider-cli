@@ -1,0 +1,91 @@
+Movie_Name,Movie_Genre,Movie_Age_Req,Movie_Runtime,Movie_Rating,Movie_Language,Movie_Actor,Movie_Stream_Plat,Movie_Info
+Toy Story,Animation,5,81,8.3,English,Tom Hanks,Disney+,"A group of toys comes to life when humans aren't around. Woody, a cowboy doll, feels threatened by Buzz Lightyear, a new action figure."
+Toy Story 2,Animation,5,92,7.9,English,Tom Hanks,Disney+,Woody is kidnapped by a toy collector. Buzz and the gang embark on a rescue mission to bring him back home.
+Toy Story 3,Animation,5,103,8.2,English,Tom Hanks,Disney+,"Andy prepares to leave for college, and his toys face an uncertain future. They end up in a daycare run by a deceitful teddy bear."
+Toy Story 4,Animation,5,100,7.7,English,Tom Hanks,Disney+,"Woody reunites with Bo Peep while trying to rescue a new toy, Forky. He faces a tough choice between loyalty and a new adventure."
+Kung Fu Panda,Animation,6,92,7.6,English,Jack Black,Netflix,"Po, a clumsy panda, is unexpectedly chosen as the Dragon Warrior. He must train to defeat the evil Tai Lung and protect the Valley of Peace."
+Kung Fu Panda 2,Animation,6,91,7.2,English,Jack Black,Netflix,"Po faces a new enemy, Lord Shen, who threatens to conquer China. He must unlock secrets from his past to stop the villain."
+Kung Fu Panda 3,Animation,6,95,7.1,English,Jack Black,Netflix,Po reunites with his long-lost father and discovers a hidden panda village. He must train his fellow pandas to defeat the supernatural warrior Kai.
+Kung Fu Panda 4,Animation,6,94,7.0,English,Jack Black,Netflix,"Po embarks on a new journey to become the Spiritual Leader of the Valley. A new villain emerges, threatening the balance of the world."
+Iron Man,Action,12,126,7.9,English,Robert Downey Jr.,Disney+,"Tony Stark, a genius billionaire, builds a high-tech suit to escape captivity. He later becomes the armored superhero, Iron Man."
+The Incredible Hulk,Action,12,112,6.7,English,Edward Norton,Disney+,Bruce Banner undergoes experiments that turn him into the Hulk. He must evade the military while searching for a cure.
+Thor,Action,12,115,7.0,English,Chris Hemsworth,Disney+,"Thor, the Norse god of thunder, is banished to Earth. He must prove himself worthy to reclaim his powers and return to Asgard."
+Captain America: The First Avenger,Action,12,124,6.9,English,Chris Evans,Disney+,Steve Rogers undergoes a military experiment and becomes Captain America. He fights against Hydra during World War II.
+The Avengers,Action,12,143,8.0,English,Robert Downey Jr.,Disney+,Earth’s mightiest heroes unite to stop Loki and his alien army. They must learn to work together to save the planet.
+Guardians of the Galaxy,Action,12,121,8.1,English,Chris Pratt,Disney+,A group of misfits must work together to stop a powerful villain. They form an unlikely team known as the Guardians of the Galaxy.
+Doctor Strange,Action,12,115,7.5,English,Benedict Cumberbatch,Disney+,A skilled surgeon learns the mystic arts after a car accident. He becomes the Sorcerer Supreme and protects the world from dark forces.
+Black Panther,Action,12,134,7.3,English,Chadwick Boseman,Disney+,T’Challa returns to Wakanda to claim his throne. He must defend his kingdom from a powerful enemy who challenges his rule.
+Avengers: Infinity War,Action,12,149,8.4,English,Josh Brolin,Disney+,The Avengers battle against the powerful warlord Thanos. He seeks the Infinity Stones to wipe out half of the universe.
+Avengers: Endgame,Action,12,181,8.4,English,Robert Downey Jr.,Disney+,The Avengers attempt to undo Thanos' destruction. They embark on a time-travel mission to restore balance to the universe.
+The Conjuring,Horror,16,112,7.5,English,Vera Farmiga,HBO Max,Paranormal investigators Ed and Lorraine Warren help a family terrorized by a dark presence. They uncover a horrifying history tied to the house.
+Hereditary,Horror,18,127,7.3,English,Toni Collette,Hulu,A family unravels terrifying secrets after their grandmother’s death. They realize their fate is bound to something sinister.
+The Exorcist,Horror,18,122,8.1,English,Linda Blair,Prime Video,A young girl becomes possessed by a demonic entity. Two priests battle to save her soul through exorcism.
+It,Horror,16,135,7.3,English,Bill Skarsgård,Netflix,A group of kids must confront their worst fears. They battle an ancient evil that takes the form of a terrifying clown.
+A Nightmare on Elm Street,Horror,18,91,7.4,English,Robert Englund,HBO Max,"A group of teens is haunted by a clawed killer in their dreams. If they die in their sleep, they die for real."
+Halloween,Horror,18,91,7.8,English,Jamie Lee Curtis,Peacock,Michael Myers escapes from a mental hospital. He returns to his hometown to go on a killing spree.
+The Texas Chainsaw Massacre,Horror,18,83,7.5,English,Gunnar Hansen,Shudder,A group of friends stumbles upon a deranged family. They must escape the chainsaw-wielding Leatherface.
+Saw,Horror,18,103,7.6,English,Tobin Bell,HBO Max,Two strangers wake up in a room with a deadly trap. They must solve twisted puzzles to survive the Jigsaw killer’s game.
+Paranormal Activity,Horror,16,86,6.3,English,Katie Featherston,Paramount+,A couple sets up cameras in their home. They soon realize they are being tormented by a demonic force.
+Insidious,Horror,16,103,6.8,English,Patrick Wilson,HBO Max,A family’s son falls into a mysterious coma. They must enter a supernatural realm to save him from dark spirits.
+The Ring,Horror,16,115,7.1,English,Naomi Watts,Peacock,A journalist investigates a cursed videotape. Anyone who watches it dies within seven days.
+The Babadook,Horror,16,94,6.8,English,Essie Davis,Shudder,A mother and son are tormented by a sinister book. The creature inside seems to come to life in their home.
+Scream,Horror,18,111,7.4,English,Neve Campbell,Paramount+,A masked killer targets a group of teenagers. He follows horror movie rules to create his terrifying game.
+The Blair Witch Project,Horror,16,81,6.5,English,Heather Donahue,Hulu,Three filmmakers disappear while investigating a local legend. Their footage reveals the horrifying truth.
+The Shining,Horror,18,146,8.4,English,Jack Nicholson,HBO Max,A writer and his family move into an isolated hotel. He descends into madness as supernatural forces take control.
+The Fast and the Furious,Action,13,106,6.8,English,Vin Diesel,Peacock,An undercover cop infiltrates a street racing gang. He struggles with his loyalty as he bonds with the crew leader.
+2 Fast 2 Furious,Action,13,107,5.9,English,Paul Walker,Peacock,Ex-cop Brian O’Conner teams up with an old friend. They work to take down a Miami drug lord by going undercover.
+The Fast and the Furious: Tokyo Drift,Action,13,104,6.0,English,Lucas Black,Peacock,A rebellious street racer moves to Tokyo. He gets involved in the underground world of drift racing.
+Fast & Furious,Action,13,107,6.6,English,Vin Diesel,Peacock,Dominic Toretto and Brian O’Conner reunite. They go undercover to take down a drug cartel.
+Fast Five,Action,13,130,7.3,English,Vin Diesel,Peacock,Dom and Brian assemble a team for a massive heist. They are pursued by a relentless federal agent.
+Fast & Furious 6,Action,13,130,7.0,English,Vin Diesel,Peacock,"The team is recruited to stop a dangerous mercenary. Dom discovers that his lost love, Letty, is still alive."
+Furious 7,Action,13,137,7.1,English,Vin Diesel,Peacock,Dom and his crew face a vengeful assassin. They race against time to retrieve a powerful hacking device.
+The Fate of the Furious,Action,13,136,6.6,English,Vin Diesel,Peacock,Dom is forced to betray his family. His team works to bring him back and stop a cyberterrorist.
+Fast & Furious Presents: Hobbs & Shaw,Action,13,137,6.5,English,Dwayne Johnson,Peacock,Rivals Hobbs and Shaw team up. They must stop a cyber-enhanced terrorist from unleashing a deadly virus.
+F9: The Fast Saga,Action,13,143,5.2,English,Vin Diesel,Peacock,"Dom faces his estranged brother, Jakob. The crew embarks on a high-speed mission to stop a world-threatening plot."
+Fast X,Action,13,141,6.0,English,Vin Diesel,Peacock,Dom and his crew face a powerful new enemy. Their past actions come back to haunt them in an explosive showdown.
+Sing,Animation,6,108,7.1,English,Matthew McConaughey,Netflix,A koala named Buster Moon hosts a singing competition. Animals from all walks of life showcase their talents.
+Sing 2,Animation,6,110,7.4,English,Matthew McConaughey,Netflix,Buster Moon and his friends dream of performing in a prestigious theater. They must convince a retired rock star to join them.
+Superbad,Comedy,17,113,7.6,English,Jonah Hill,Netflix,Two high school friends set out to buy alcohol for a party. Their night turns into a series of hilarious misadventures.
+Dumb and Dumber,Comedy,13,107,7.3,English,Jim Carrey,HBO Max,Two well-meaning but dimwitted friends embark on a road trip. Their journey is filled with absurd and hilarious situations.
+Anchorman: The Legend of Ron Burgundy,Comedy,13,94,7.2,English,Will Ferrell,Paramount+,A top news anchor struggles to maintain his dominance. A talented female journalist shakes up the newsroom.
+The Hangover,Comedy,17,100,7.7,English,Bradley Cooper,Netflix,A bachelor party in Las Vegas goes horribly wrong. The groomsmen must retrace their steps to find their missing friend.
+Step Brothers,Comedy,17,98,6.9,English,Will Ferrell,Hulu,"Two immature, middle-aged men become stepbrothers. Their childish rivalry turns into an unexpected friendship."
+Borat,Comedy,17,84,7.4,English,Sacha Baron Cohen,Amazon Prime,A Kazakh journalist travels across America. His antics lead to outrageous and shocking encounters.
+Zombieland,Comedy,17,88,7.6,English,Jesse Eisenberg,Netflix,Survivors navigate a zombie apocalypse with humor. They follow rules and form an unexpected family.
+21 Jump Street,Comedy,17,109,7.2,English,Channing Tatum,Hulu,Two cops go undercover in a high school. They must bust a drug ring while reliving teenage drama.
+The Other Guys,Comedy,13,107,6.6,English,Mark Wahlberg,HBO Max,Two desk-bound detectives get their chance at action. Their case leads to hilarious and unexpected chaos.
+Tropic Thunder,Comedy,17,107,7.0,English,Ben Stiller,Netflix,Actors filming a war movie are thrown into real danger. They must use their Hollywood skills to survive.
+Shaun of the Dead,Comedy,17,99,7.9,English,Simon Pegg,Amazon Prime,A slacker tries to win back his ex during a zombie outbreak. He devises a ridiculous survival plan with his best friend.
+We’re the Millers,Comedy,17,110,7.0,English,Jason Sudeikis,Hulu,A small-time drug dealer creates a fake family. They embark on a chaotic road trip to smuggle contraband.
+Wedding Crashers,Comedy,17,119,7.0,English,Owen Wilson,HBO Max,Two bachelors crash weddings for free food and fun. Their plans unravel when one of them falls in love.
+Horrible Bosses,Comedy,17,98,6.9,English,Jason Bateman,Netflix,Three friends conspire to get rid of their terrible bosses. Their plan quickly spirals into chaos.
+The 40-Year-Old Virgin,Comedy,17,116,7.1,English,Steve Carell,Amazon Prime,A shy electronics store worker struggles with dating. His coworkers set out to change his luck in love.
+Napoleon Dynamite,Comedy,13,96,7.0,English,Jon Heder,Hulu,An awkward teenager navigates high school in a quirky town. His offbeat personality makes for hilarious moments.
+Dodgeball: A True Underdog Story,Comedy,13,92,6.7,English,Vince Vaughn,HBO Max,A ragtag team competes in a dodgeball tournament. They must win to save their local gym from closure.
+Ferris Bueller's Day Off,Comedy,13,103,7.8,English,Matthew Broderick,Netflix,A high school slacker fakes an illness. He embarks on an adventure-filled day off in Chicago.
+Ghostbusters,Comedy,13,105,7.8,English,Bill Murray,HBO Max,A team of eccentric scientists starts a ghost-catching business. They face a supernatural threat in New York City.
+Monty Python and the Holy Grail,Comedy,13,91,8.2,English,Graham Chapman,Netflix,King Arthur and his knights search for the Holy Grail. Their quest is filled with absurdity and hilarious encounters.
+Hot Fuzz,Comedy,17,121,7.8,English,Simon Pegg,Amazon Prime,A skilled London cop is transferred to a quiet village. He uncovers a shocking conspiracy behind its peaceful facade.
+Clueless,Comedy,13,97,6.9,English,Alicia Silverstone,Paramount+,A fashionable high school girl plays matchmaker. She discovers love is more complicated than she thought.
+Legally Blonde,Comedy,13,96,6.4,English,Reese Witherspoon,Hulu,A sorority queen enrolls in Harvard Law School. She proves that being fashionable and smart aren’t mutually exclusive.
+Austin Powers: International Man of Mystery,Comedy,13,94,7.0,English,Mike Myers,HBO Max,"A British spy from the 1960s is frozen and revived in the 1990s. He must stop his old nemesis, Dr. Evil."
+Talladega Nights: The Ballad of Ricky Bobby,Comedy,13,108,6.6,English,Will Ferrell,Netflix,A NASCAR driver must reclaim his glory. His rivalry with a French driver leads to hilarious antics.
+The Grand Budapest Hotel,Comedy,13,99,8.1,English,Ralph Fiennes,Hulu,A legendary hotel concierge is framed for murder. He and his loyal protégé embark on a thrilling adventure.
+"Crazy, Stupid, Love.",Comedy,13,118,7.4,English,Steve Carell,HBO Max,A middle-aged man’s life falls apart after a divorce. A charismatic bachelor teaches him the art of dating.
+Meet the Parents,Comedy,13,108,7.0,English,Ben Stiller,Peacock,A man tries to impress his girlfriend’s strict father. A series of embarrassing events unfold.
+Game Night,Comedy,17,100,6.9,English,Jason Bateman,Amazon Prime,A game night among friends turns into a real mystery. They must unravel the truth before things get dangerous.
+School of Rock,Comedy,6,109,7.2,English,Jack Black,Netflix,A struggling musician poses as a substitute teacher. He turns his students into a rock band.
+Beverly Hills Cop,Comedy,17,105,7.3,English,Eddie Murphy,Hulu,A Detroit cop investigates a murder in Beverly Hills. His unconventional style clashes with local law enforcement.
+The Mask,Comedy,13,101,6.9,English,Jim Carrey,HBO Max,"A timid bank clerk finds a magical mask. He transforms into a zany, mischievous character with superpowers."
+Deadpool,Comedy,17,108,8.0,English,Ryan Reynolds,Disney+,A wisecracking anti-hero seeks revenge. His dark humor and action-packed adventure make for a unique superhero film.
+Honest Thief,Action,13,99,6.0,English,Liam Neeson,Netflix,"A notorious bank robber tries to turn himself in. Corrupt FBI agents double-cross him, forcing him to go on the run."
+Run All Night,Action,17,114,6.6,English,Liam Neeson,Netflix,A hitman must protect his son from a ruthless mob boss. He has one night to set things right.
+Taken,Action,13,93,7.8,English,Liam Neeson,Netflix,A retired CIA agent uses his skills to rescue his kidnapped daughter. He takes down an international human trafficking ring.
+The Ice Road,Action,13,108,5.6,English,Liam Neeson,Netflix,A seasoned ice road trucker leads a dangerous rescue mission. He must navigate melting ice and corporate sabotage.
+In the Land of Saints and Sinners,Action,17,110,6.5,English,Liam Neeson,Netflix,A retired assassin in a remote Irish village is drawn into one final mission. He must confront his violent past to protect the innocent.
+Memory,Action,17,114,5.7,English,Liam Neeson,Netflix,An expert assassin suffering from memory loss turns against his employers. He fights to expose corruption before he forgets his own mission.
+Marlowe,Action,13,110,5.9,English,Liam Neeson,Netflix,A private detective is drawn into a web of lies and crime. He must solve a case that leads to a deadly conspiracy.
+The Marksman,Action,13,108,5.6,English,Liam Neeson,Netflix,A rancher on the Arizona border becomes the unlikely protector of a young boy. He must help him escape a deadly cartel.
+Retribution,Action,13,111,6.2,English,Liam Neeson,Netflix,A businessman receives a call that his car is rigged with explosives. He must follow a series of dangerous tasks to keep his family alive.
+A Prayer for the Dying,Action,17,107,5.9,English,Liam Neeson,Netflix,A hitman with a conscience tries to leave his violent past behind. But he is pulled back into a dangerous underworld.
+Seraphim Falls,Action,17,115,6.7,English,Liam Neeson,Netflix,A Civil War veteran is relentlessly pursued by a vengeful colonel. Their deadly game of cat-and-mouse takes them across the frontier.
